@@ -1,0 +1,66 @@
+name: app1
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  audioplayers: ^6.5.1
+  url_launcher: ^6.2.5
+  video_player: ^2.11.0
+  
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/Image/albetra.jpg
+    - assets/Image/wadi_ram.jpg
+    - assets/Image/dead_sea.jpg
+    - assets/Image/mount_nebo.jpg
+    - assets/Image/jerash.jpg        
+    - assets/video/Jordan.mp4
+    - assets/oudio/finish.mp3
+    - assets/oudio/wrong.mp3
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
